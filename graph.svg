@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="574" viewBox="0 0 1120 574" role="img" aria-labelledby="name description">
+<title id="name">Модерация вопросов и ответов по правилам площадки</title>
+<desc id="description">Из трёх входов путь к карточке товара идёт через вершину 7. Пунктир показывает обновление правил.</desc>
+<rect width="1120" height="574" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#17344C">
+<g id="edge-1-5"><path d="M170 100H338" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(338 100) rotate(0)"/>
+<text x="254" y="87" font-size="17" font-weight="400" fill="#264760">текст вопроса</text>
+</g>
+<g id="edge-2-5"><path d="M170 173H338" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(338 173) rotate(0)"/>
+<text x="254" y="160" font-size="17" font-weight="400" fill="#264760">текст ответа</text>
+</g>
+<g id="edge-3-6"><path d="M170 484H338" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(338 484) rotate(0)"/>
+<text x="253" y="453" font-size="17" font-weight="400" fill="#264760">жалоба</text>
+<text x="253" y="472" font-size="17" font-weight="400" fill="#264760">и ссылка</text>
+</g>
+<g id="edge-4-5"><path d="M170 316H183Q198 316 198 301V277Q198 262 213 262H307Q322 262 322 247V223Q322 208 337 208H338" fill="none" stroke="#3967B1" stroke-width="2.6" stroke-dasharray="7 6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#3967B1" transform="translate(338 208) rotate(0)"/>
+<text x="259" y="232" font-size="17" font-weight="400" fill="#3967B1">условия</text>
+<text x="259" y="251" font-size="17" font-weight="400" fill="#3967B1">проверки</text>
+</g>
+<g id="edge-4-6"><path d="M170 350H183Q198 350 198 365V378Q198 393 213 393H307Q322 393 322 408V413Q322 428 337 428H338" fill="none" stroke="#3967B1" stroke-width="2.6" stroke-dasharray="7 6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#3967B1" transform="translate(338 428) rotate(0)"/>
+<text x="260" y="381" font-size="17" font-weight="400" fill="#3967B1">инструкции</text>
+</g>
+<g id="edge-5-6"><path d="M426 231V396" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(426 396) rotate(90)"/>
+<rect x="348" y="300" width="156" height="30" fill="#fff"/>
+<text x="426" y="322" font-size="17" font-weight="400" fill="#264760">спорный случай</text>
+</g>
+<g id="edge-5-7"><path d="M510 158H718Q736 158 736 176V250" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(736 250) rotate(90)"/>
+<text x="622" y="127" font-size="17" font-weight="400" fill="#264760">автоматическое</text>
+<text x="622" y="146" font-size="17" font-weight="400" fill="#264760">решение</text>
+</g>
+<g id="edge-6-7"><path d="M510 456H718Q736 456 736 438V380" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(736 380) rotate(-90)"/>
+<text x="613" y="425" font-size="17" font-weight="400" fill="#264760">решение</text>
+<text x="613" y="444" font-size="17" font-weight="400" fill="#264760">модератора</text>
+</g>
+<g id="edge-7-8"><path d="M818 288H864Q882 288 882 270V176Q882 158 900 158H946" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(946 158) rotate(0)"/>
+<rect x="824" y="199" width="116" height="47" fill="#fff"/>
+<text x="881" y="219" font-size="17" font-weight="400" fill="#264760">показать</text>
+<text x="881" y="238" font-size="17" font-weight="400" fill="#264760">или скрыть</text>
+</g>
+<g id="edge-7-9"><path d="M818 342H864Q882 342 882 360V438Q882 456 900 456H946" fill="none" stroke="#41627A" stroke-width="2.6"/>
+<path d="M0 0L-12 -6L-12 6Z" fill="#41627A" transform="translate(946 456) rotate(0)"/>
+<rect x="824" y="376" width="116" height="47" fill="#fff"/>
+<text x="882" y="396" font-size="17" font-weight="400" fill="#264760">статус</text>
+<text x="882" y="415" font-size="17" font-weight="400" fill="#264760">и причина</text>
+</g>
+<g id="node-1"><rect x="16" y="37" width="154" height="92" rx="14" fill="#F1F6FA" stroke="#A7BDC9" stroke-width="1.7"/>
+<circle cx="93" cy="62" r="16" fill="#34566E"/>
+<text x="93" y="68" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="93" y="96" font-size="18" font-weight="700" fill="#16344B">Приём</text>
+<text x="93" y="116" font-size="18" font-weight="700" fill="#16344B">вопросов</text>
+</g>
+<g id="node-2"><rect x="16" y="148" width="154" height="92" rx="14" fill="#F1F6FA" stroke="#A7BDC9" stroke-width="1.7"/>
+<circle cx="93" cy="173" r="16" fill="#34566E"/>
+<text x="93" y="179" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<text x="93" y="207" font-size="18" font-weight="700" fill="#16344B">Приём</text>
+<text x="93" y="227" font-size="18" font-weight="700" fill="#16344B">ответов</text>
+</g>
+<g id="node-4"><rect x="16" y="287" width="154" height="92" rx="14" fill="#EEF3FF" stroke="#9EB6DB" stroke-width="1.7"/>
+<circle cx="93" cy="318" r="16" fill="#3967B1"/>
+<text x="93" y="324" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<text x="93" y="352" font-size="18" font-weight="700" fill="#16344B">База правил</text>
+</g>
+<g id="node-3"><rect x="16" y="429" width="154" height="92" rx="14" fill="#F1F6FA" stroke="#A7BDC9" stroke-width="1.7"/>
+<circle cx="93" cy="454" r="16" fill="#34566E"/>
+<text x="93" y="460" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<text x="93" y="488" font-size="18" font-weight="700" fill="#16344B">Приём</text>
+<text x="93" y="508" font-size="18" font-weight="700" fill="#16344B">жалоб</text>
+</g>
+<g id="node-5"><rect x="342" y="85" width="168" height="146" rx="14" fill="#EBF7F5" stroke="#78B8B1" stroke-width="1.7"/>
+<circle cx="426" cy="143" r="16" fill="#166C68"/>
+<text x="426" y="149" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<text x="426" y="177" font-size="18" font-weight="700" fill="#16344B">Автофильтр</text>
+</g>
+<g id="node-6"><rect x="342" y="400" width="168" height="112" rx="14" fill="#EBF7F5" stroke="#78B8B1" stroke-width="1.7"/>
+<circle cx="426" cy="441" r="16" fill="#166C68"/>
+<text x="426" y="447" font-size="18" font-weight="700" fill="#ffffff">6</text>
+<text x="426" y="475" font-size="18" font-weight="700" fill="#16344B">Модератор</text>
+</g>
+<g id="node-7"><rect x="654" y="254" width="164" height="122" rx="14" fill="#FFF0EB" stroke="#CF5334" stroke-width="2.7"/>
+<circle cx="736" cy="294" r="16" fill="#AF361F"/>
+<text x="736" y="300" font-size="18" font-weight="700" fill="#ffffff">7</text>
+<text x="736" y="328" font-size="18" font-weight="700" fill="#AF361F">Применение</text>
+<text x="736" y="348" font-size="18" font-weight="700" fill="#AF361F">решения</text>
+</g>
+<g id="node-8"><rect x="950" y="107" width="154" height="102" rx="14" fill="#EBF7F5" stroke="#78B8B1" stroke-width="1.7"/>
+<circle cx="1027" cy="137" r="16" fill="#166C68"/>
+<text x="1027" y="143" font-size="18" font-weight="700" fill="#ffffff">8</text>
+<text x="1027" y="171" font-size="18" font-weight="700" fill="#16344B">Карточка</text>
+<text x="1027" y="191" font-size="18" font-weight="700" fill="#16344B">товара</text>
+</g>
+<g id="node-9"><rect x="950" y="405" width="154" height="102" rx="14" fill="#EBF7F5" stroke="#78B8B1" stroke-width="1.7"/>
+<circle cx="1027" cy="441" r="16" fill="#166C68"/>
+<text x="1027" y="447" font-size="18" font-weight="700" fill="#ffffff">9</text>
+<text x="1027" y="475" font-size="18" font-weight="700" fill="#16344B">Уведомления</text>
+</g>
+<path d="M20 553H64" stroke="#3967B1" stroke-width="2.6" stroke-dasharray="7 6"/>
+<text x="166" y="559" font-size="17" font-weight="400" fill="#3967B1">Обновление правил</text>
+<circle cx="358" cy="553" r="8" fill="#AF361F"/>
+<text x="429" y="559" font-size="17" font-weight="400" fill="#A13320">Точка отказа</text>
+</g></svg>
